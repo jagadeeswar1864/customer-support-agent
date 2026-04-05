@@ -1,0 +1,41 @@
+REFUND POLICY
+=============
+Refunds are processed within 5 business days of the request being approved.
+To initiate a refund, customers must contact support within 30 days of purchase.
+Refunds are issued to the original payment method only.
+Digital products are non-refundable once downloaded or accessed.
+Shipping charges are non-refundable unless the return is due to our error.
+
+PASSWORD & ACCOUNT
+==================
+You can reset your password by clicking "Forgot Password" on the login page.
+A reset link will be sent to your registered email address.
+The reset link expires after 24 hours — request a new one if expired.
+For account lockouts after 5 failed attempts, contact support directly.
+
+TECHNICAL SUPPORT
+=================
+Technical issues are acknowledged within 2 hours and resolved within 24 hours.
+For critical issues affecting business operations, response time is under 1 hour.
+Customers can track their ticket status via the support portal.
+Common fixes: clear browser cache, disable extensions, try incognito mode.
+
+SHIPPING & DELIVERY
+===================
+Standard shipping takes 5–7 business days.
+Express shipping takes 2–3 business days and costs an additional fee.
+International orders may take 10–15 business days.
+Once shipped, a tracking link is sent to the customer's email.
+
+PRODUCT INFORMATION
+===================
+All products come with a 1-year manufacturer warranty.
+Product specifications are available on the product detail page.
+Bulk order discounts are available for orders above 10 units — contact sales.
+Custom configurations are available for enterprise customers.
+
+COMPLAINTS & ESCALATION
+========================
+All complaints are acknowledged within 4 business hours.
+Unresolved complaints are escalated to a senior support manager within 48 hours.
+Customers can request escalation at any time by mentioning "escalate" in their email.
